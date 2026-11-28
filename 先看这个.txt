@@ -1,5 +1,5 @@
 灰潮 · 远程分发点
-这个文件夹里一共 6 个文件，一起全选传上去就行：manifest.json、loader.js、index.html、一个补丁 js、两份说明。
+这个文件夹里一共 7 个文件，一起全选传上去就行：manifest.json、loader.js、index.html、changelog.html、一个补丁 js、两份说明。
 要发布到 GitHub Pages 的话：
   1. 打开 github.com/new，仓库名填 huichao，选 Public，点最下面的绿色 Create repository。
   2. 新页面点「uploading an existing file」（或右上 Add file → Upload files）。
