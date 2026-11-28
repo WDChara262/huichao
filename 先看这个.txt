@@ -1,0 +1,11 @@
+灰潮 · 远程分发点
+这个文件夹里一共 6 个文件，一起全选传上去就行：manifest.json、loader.js、index.html、一个补丁 js、两份说明。
+要发布到 GitHub Pages 的话：
+  1. 打开 github.com/new，仓库名填 huichao，选 Public，点最下面的绿色 Create repository。
+  2. 新页面点「uploading an existing file」（或右上 Add file → Upload files）。
+  3. 打开这个文件夹，把里面所有文件一起拖进网页（别拖文件夹本身，会多一层目录）。
+  4. 点页面下方的绿色 Commit changes。
+  5. 仓库 Settings → 左边 Pages → Source 选 Deploy from a branch → Branch 选 main、目录 / (root) → Save。
+  6. 等一两分钟，那个页面上方会显示地址。
+本卡已经按 https://wdchara262.github.io/huichao/ 配好了，传上去就生效。
+详细图文在 如何发布.md 里。
