@@ -2,11 +2,11 @@
   "schema": 1,
   "card": "灰潮",
   "channel": "stable",
-  "updated": "2026-11-28T09:13:19Z",
+  "updated": "2026-11-28T09:36:24Z",
   "kill": false,
   "minCardVersion": "0.44.0",
-  "latestCardVersion": "0.49.46",
-  "changelogUrl": "",
+  "latestCardVersion": "0.49.47",
+  "changelogUrl": "https://wdchara262.github.io/huichao/changelog.html",
   "notices": [
     {
       "id": "n-20261128-1",
