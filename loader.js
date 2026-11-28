@@ -411,7 +411,7 @@
         a.href = changelogUrl;
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
-        a.textContent = '完整记录';
+        a.textContent = '改了什么';
         a.setAttribute('style', 'color:#8fb3ff;text-decoration:none;font-size:12px;');
         foot.appendChild(a);
       }
