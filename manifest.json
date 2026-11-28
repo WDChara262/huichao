@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "card": "灰潮",
+  "channel": "stable",
+  "updated": "2026-11-28T08:28:09Z",
+  "kill": false,
+  "minCardVersion": "0.44.0",
+  "latestCardVersion": "0.49.44",
+  "changelogUrl": "",
+  "notices": [
+    {
+      "id": "n-20261128-1",
+      "level": "info",
+      "text": "灰潮已接入远程修补：小问题不再需要重新导入角色卡。"
+    }
+  ],
+  "patches": [
+    {
+      "id": "hc-0.47.2-statusbar-retry",
+      "target": "script:11",
+      "mode": "eval",
+      "requiresCard": ">=0.47.0 <0.48.0",
+      "url": "hc-0.47.2-statusbar-retry.js",
+      "sha256": "6c433b8fef2b503a0bda0756eaad6acacc623b886b07c45daaed9d4e1b41a0da",
+      "bytes": 1642,
+      "rolledOutPercent": 0,
+      "note": "示例补丁（percent:0 = 不发布）。状态栏刷新失败时重试一次，并给空状态补占位。",
+      "user": {
+        "title": "状态栏刷新更稳了",
+        "detail": "打开旧楼层时如果渲染失败，会自动再试一次。"
+      }
+    }
+  ]
+}
