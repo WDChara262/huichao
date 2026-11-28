@@ -2,11 +2,11 @@
  * id:      hc-0.47.2-statusbar-retry
  * target:  script:11
  * mode:    eval
- * requires: >=0.47.0 <0.48.0
- * percent: 0
+ * requires: >=0.49.0
+ * percent: 100
  * user:    状态栏刷新更稳了
  * user-detail: 打开旧楼层时如果渲染失败，会自动再试一次。
- * note:    示例补丁（percent:0 = 不发布）。状态栏刷新失败时重试一次，并给空状态补占位。
+ * note:    正式发布（100%）。状态栏刷新失败时重试一次，并给空状态补占位。
  */
 
 (function () {
