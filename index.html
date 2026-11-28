@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>灰潮 · 远程分发点</title>
+<style>
+ body{font:15px/1.75 system-ui,-apple-system,"Microsoft YaHei",sans-serif;background:#14161a;color:#d7dce3;
+      margin:0;padding:40px 24px;max-width:640px}
+ h1{font-size:18px;margin:0 0 6px} .sub{color:#7a8394;margin-bottom:24px;font-size:13px}
+ .ok{color:#6fcf97} code{background:#1d2129;padding:2px 7px;border-radius:4px;color:#8fb3ff;font-size:13px}
+ pre{background:#1d2129;padding:14px 16px;border-radius:8px;overflow:auto;font-size:13px;border:1px solid #232833}
+ a{color:#8fb3ff}
+</style>
+<h1 class="ok">这个地址已经在工作了</h1>
+<div class="sub">灰潮远程分发点 · 下面是你的 manifest 地址</div>
+<p>把它填进 <code>08-远程分发/loader/18-灰潮远程补丁.js</code> 的 <code>DEFAULTS.sources</code>：</p>
+<pre id="u">读取中…</pre>
+<p>或者把这一行直接发给做卡的人：</p>
+<pre id="v"></pre>
+<script>
+ var base = location.origin + location.pathname.replace(/index\.html?$/, '');
+ document.getElementById('u').textContent = base + 'manifest.json';
+ document.getElementById('v').textContent = base;
+</script>
